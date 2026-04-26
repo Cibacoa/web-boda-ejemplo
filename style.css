@@ -1,0 +1,26 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    text-align: center;
+    background-color: #fcfcfc;
+    color: #333;
+    padding: 50px;
+}
+
+h1 {
+    font-weight: 300;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.placeholder-image {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    border-radius: 8px;
+    color: #888;
+}
